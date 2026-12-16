@@ -1,6 +1,10 @@
 # Juego de rol en Prolog
 
-**Materia**: Lenguajes de Programación | **Periodo**: 2026-2 | **Estado**: Completado
+Área/Categoría: Lenguajes de Programación | Periodo: 2026-2 | Estado: Completado
+
+## Equipo de trabajo
+
+- [Jeremy Llerena](https://github.com/AlexGamerylo)
 
 ## Capturas / Demo
 
@@ -29,14 +33,14 @@ swipl clase.pl
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 8 |
-| Issues/PRs fusionados | 3/3 |
+| Commits totales | 10 |
+| Issues/PRs fusionados | 1/1 issues · 4/4 PRs |
 | Cobertura de pruebas | 0 % |
-| Última actualización | 2026-12-10 |
+| Última actualización | 2026-12-16 |
 
-## Reflexión y Aprendizajes
+## Retrospectiva y Aprendizajes
 
-- Habilidades desarrolladas: modelar un problema con hechos y reglas, y usar recursión en lugar de ciclos.
-- Qué funcionó bien: separar los datos (personajes, misiones) de las reglas que los consultan.
-- Qué se podría mejorar: un error de sintaxis en `generar_reporte` pasó sin probar; conviene cargar el archivo y correr consultas antes de cada commit.
-- Conceptos clave aplicados de la materia: paradigma lógico, unificación, backtracking, recursión con caso base y listas (`member/2`, `append/3`).
+- **Habilidades desarrolladas:** modelar un problema con hechos y reglas, y usar recursión en lugar de ciclos.
+- **Qué funcionó bien:** separar los datos (personajes, misiones) de las reglas que los consultan.
+- **Qué se podría mejorar:** un error de sintaxis en `generar_reporte` pasó sin probar; conviene cargar el archivo y correr consultas antes de cada commit.
+- **Conceptos técnicos clave aplicados:** paradigma lógico, unificación, backtracking, recursión con caso base y listas (`member/2`, `append/3`).
