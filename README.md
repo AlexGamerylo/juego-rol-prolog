@@ -8,13 +8,13 @@
 
 ## Capturas / Demo
 
-![Vista principal](docs/screenshots/main.png)
+![Consultas en SWI-Prolog](docs/screenshots/main.png)
 
 ## Funcionalidad
 
-- [x] Hechos de personajes, misiones, inventarios y armas [Commit](https://github.com/AlexGamerylo/lenguajes-programacion/commit/32045c3)
-- [x] Reglas de XP y daño acumulado con recursión, comparación de personajes [Commit](https://github.com/AlexGamerylo/lenguajes-programacion/commit/be38db0)
-- [x] Requisitos de misión, fusión de inventarios con `append/3` y reporte narrativo [Commit](https://github.com/AlexGamerylo/lenguajes-programacion/commit/a7a5708)
+- [x] Hechos de personajes, misiones, inventarios y armas [Commit](https://github.com/AlexGamerylo/juego-rol-prolog/commit/32045c3)
+- [x] Reglas de XP y daño acumulado con recursión, comparación de personajes [Commit](https://github.com/AlexGamerylo/juego-rol-prolog/commit/be38db0)
+- [x] Requisitos de misión, fusión de inventarios con `append/3` y reporte narrativo [Commit](https://github.com/AlexGamerylo/juego-rol-prolog/commit/a7a5708)
 
 ## Tecnologías
 
@@ -23,8 +23,8 @@
 ## Ejecución
 
 ```bash
-git clone https://github.com/AlexGamerylo/lenguajes-programacion.git
-cd lenguajes-programacion
+git clone https://github.com/AlexGamerylo/juego-rol-prolog.git
+cd juego-rol-prolog
 swipl clase.pl
 ?- generar_reporte('Rin', m3, Msg).
 ```
