@@ -33,8 +33,8 @@ swipl clase.pl
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 13 |
-| Issues/PRs fusionados | 2/2 issues · 5/5 PRs |
+| Commits totales | 16 |
+| Issues/PRs fusionados | 3/3 issues · 6/6 PRs |
 | Cobertura de pruebas | 0 % |
 | Última actualización | 2026-12-16 |
 
